@@ -3,6 +3,9 @@
     ```bash
     curl -fsSL https://opencode.ai/install | bash
     ```
+    ```bash
+    curl -fsSL https://opencode.ai/v2/install | bash
+    ```
 2. After the installation script finishes, the opencode binary path will automatically be added to your environment variables. To start using the command, open a new terminal tab.
 
 ### Steps to running Gemini CLI with devconatiner.
